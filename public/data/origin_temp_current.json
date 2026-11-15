@@ -1,11 +1,93 @@
 {
   "study_permits": {
-    "ref_year": null,
-    "top10": []
+    "ref_year": 2025,
+    "top10": [
+      {
+        "country": "India",
+        "count": 98945
+      },
+      {
+        "country": "China",
+        "count": 51545
+      },
+      {
+        "country": "Nigeria",
+        "count": 27620
+      },
+      {
+        "country": "Philippines",
+        "count": 21040
+      },
+      {
+        "country": "France",
+        "count": 13765
+      },
+      {
+        "country": "Vietnam",
+        "count": 10310
+      },
+      {
+        "country": "Iran",
+        "count": 9545
+      },
+      {
+        "country": "South Korea",
+        "count": 9255
+      },
+      {
+        "country": "United States",
+        "count": 8750
+      },
+      {
+        "country": "Mexico",
+        "count": 8280
+      }
+    ]
   },
   "work_permits": {
-    "ref_year": null,
-    "top10": []
+    "ref_year": 2025,
+    "top10": [
+      {
+        "country": "India",
+        "count": 28860
+      },
+      {
+        "country": "Haiti",
+        "count": 22185
+      },
+      {
+        "country": "Mexico",
+        "count": 14430
+      },
+      {
+        "country": "Nigeria",
+        "count": 10835
+      },
+      {
+        "country": "Iran",
+        "count": 8425
+      },
+      {
+        "country": "Bangladesh",
+        "count": 6140
+      },
+      {
+        "country": "China",
+        "count": 5790
+      },
+      {
+        "country": "Congo, Democratic Republic of the",
+        "count": 5000
+      },
+      {
+        "country": "Ghana",
+        "count": 4855
+      },
+      {
+        "country": "Pakistan",
+        "count": 4850
+      }
+    ]
   },
   "asylum_claimants": {
     "ref_year": null,
@@ -15,21 +97,13 @@
   "source": "IRCC open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-11-08T16:51:25.425010",
-    "latest_source_reference": null,
+    "generated_at": "2026-11-15T17:31:00.217243",
+    "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
       {
         "dataset_key": "asylum_claimants_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4"
-      },
-      {
-        "dataset_key": "study_permits_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=90115b00-f9b8-49e8-afa3-b4cff8facaee"
-      },
-      {
-        "dataset_key": "work_permits_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=360024f2-17e9-4558-bfc1-3616485d65b9"
+        "error": "Missing asylum claimant XLSX resources"
       }
     ],
     "sources": [
@@ -41,30 +115,30 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.421000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4"
+        "loaded_at": "2026-11-15 17:31:00.214000",
+        "notes": "Missing asylum claimant XLSX resources"
       },
       {
         "dataset_key": "study_permits_monthly",
         "source_family": "ircc",
-        "source_id": "IRCC-90115b00",
-        "resource_id": null,
-        "reference_period": null,
-        "cadence": null,
-        "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.151000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=90115b00-f9b8-49e8-afa3-b4cff8facaee"
+        "source_id": "90115b00-f9b8-49e8-afa3-b4cff8facaee",
+        "resource_id": "2dc2f5e8-a7db-4986-bc8f-6a971b26b424",
+        "reference_period": "2015 to 2026",
+        "cadence": "Monthly",
+        "status": "success",
+        "loaded_at": "2026-11-15 17:30:55.597000",
+        "notes": null
       },
       {
         "dataset_key": "work_permits_monthly",
         "source_family": "ircc",
-        "source_id": "IRCC-360024f2",
-        "resource_id": null,
-        "reference_period": null,
-        "cadence": null,
-        "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.234000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=360024f2-17e9-4558-bfc1-3616485d65b9"
+        "source_id": "360024f2-17e9-4558-bfc1-3616485d65b9",
+        "resource_id": "2988617a-5568-49c2-a146-d9155babb592",
+        "reference_period": "2015 to 2026",
+        "cadence": "Monthly",
+        "status": "success",
+        "loaded_at": "2026-11-15 17:30:59.486000",
+        "notes": null
       }
     ]
   }

@@ -1,6 +1,132 @@
 {
   "data": [
     {
+      "date": "2015-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2015-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 226435,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2015-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 16495,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2016-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2016-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 275405,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2016-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 21055,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2017-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2017-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 327435,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2017-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 38265,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2018-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2018-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 367050,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2018-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 52185,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2019-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2019-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 411855,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2019-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 62875,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2020-01-01",
+      "stream": "annual_asylum_claimants",
+      "count": 0,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2020-01-01",
+      "stream": "annual_study_permit_holders",
+      "count": 271100,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
+      "date": "2020-01-01",
+      "stream": "annual_work_permit_holders",
+      "count": 48035,
+      "cadence": "annual",
+      "source_origin": "ircc"
+    },
+    {
       "date": "2021-07-01",
       "stream": "asylum_no_permit",
       "count": 68396,
@@ -1225,21 +1351,13 @@
   },
   "note": "Quarterly StatsCan data is used where available. Earlier years fall back to annual IRCC series and are labeled as blended history.",
   "freshness": {
-    "generated_at": "2026-11-08T16:51:25.425010",
-    "latest_source_reference": "2021-07-01 to 2026-07-01",
+    "generated_at": "2026-11-15T17:31:00.217243",
+    "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
       {
         "dataset_key": "asylum_claimants_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4"
-      },
-      {
-        "dataset_key": "study_permits_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=90115b00-f9b8-49e8-afa3-b4cff8facaee"
-      },
-      {
-        "dataset_key": "work_permits_monthly",
-        "error": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=360024f2-17e9-4558-bfc1-3616485d65b9"
+        "error": "Missing asylum claimant XLSX resources"
       }
     ],
     "sources": [
@@ -1251,8 +1369,8 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.421000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=b6cbcf4d-f763-4924-a2fb-8cc4a06e3de4"
+        "loaded_at": "2026-11-15 17:31:00.214000",
+        "notes": "Missing asylum claimant XLSX resources"
       },
       {
         "dataset_key": "npr_by_type_quarterly",
@@ -1262,30 +1380,30 @@
         "reference_period": "2021-07-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-08 16:49:43.475000",
+        "loaded_at": "2026-11-15 17:29:29.921000",
         "notes": null
       },
       {
         "dataset_key": "study_permits_monthly",
         "source_family": "ircc",
-        "source_id": "IRCC-90115b00",
-        "resource_id": null,
-        "reference_period": null,
-        "cadence": null,
-        "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.151000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=90115b00-f9b8-49e8-afa3-b4cff8facaee"
+        "source_id": "90115b00-f9b8-49e8-afa3-b4cff8facaee",
+        "resource_id": "2dc2f5e8-a7db-4986-bc8f-6a971b26b424",
+        "reference_period": "2015 to 2026",
+        "cadence": "Monthly",
+        "status": "success",
+        "loaded_at": "2026-11-15 17:30:55.597000",
+        "notes": null
       },
       {
         "dataset_key": "work_permits_monthly",
         "source_family": "ircc",
-        "source_id": "IRCC-360024f2",
-        "resource_id": null,
-        "reference_period": null,
-        "cadence": null,
-        "status": "failed",
-        "loaded_at": "2026-11-08 16:51:25.234000",
-        "notes": "429 Client Error: Too Many Requests for url: https://open.canada.ca/data/api/action/package_show?id=360024f2-17e9-4558-bfc1-3616485d65b9"
+        "source_id": "360024f2-17e9-4558-bfc1-3616485d65b9",
+        "resource_id": "2988617a-5568-49c2-a146-d9155babb592",
+        "reference_period": "2015 to 2026",
+        "cadence": "Monthly",
+        "status": "success",
+        "loaded_at": "2026-11-15 17:30:59.486000",
+        "notes": null
       }
     ]
   }
