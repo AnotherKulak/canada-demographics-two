@@ -45,7 +45,7 @@
   "source": "IRCC Permanent Residents \u2014 open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-11-15T17:31:00.217243",
+    "generated_at": "2026-11-22T18:08:59.153316",
     "latest_source_reference": "2015 to 2026",
     "stale": false,
     "failed_sources": [],
@@ -58,7 +58,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:31:00.019000",
+        "loaded_at": "2026-11-22 18:08:58.939000",
         "notes": null
       }
     ]

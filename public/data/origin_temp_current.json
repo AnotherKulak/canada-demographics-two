@@ -4,31 +4,31 @@
     "top10": [
       {
         "country": "India",
-        "count": 98945
+        "count": 98910
       },
       {
         "country": "China",
-        "count": 51545
+        "count": 51520
       },
       {
         "country": "Nigeria",
-        "count": 27620
+        "count": 27610
       },
       {
         "country": "Philippines",
-        "count": 21040
+        "count": 21030
       },
       {
         "country": "France",
-        "count": 13765
+        "count": 13760
       },
       {
         "country": "Vietnam",
-        "count": 10310
+        "count": 10300
       },
       {
         "country": "Iran",
-        "count": 9545
+        "count": 9540
       },
       {
         "country": "South Korea",
@@ -40,7 +40,7 @@
       },
       {
         "country": "Mexico",
-        "count": 8280
+        "count": 8270
       }
     ]
   },
@@ -49,15 +49,15 @@
     "top10": [
       {
         "country": "India",
-        "count": 28860
+        "count": 28835
       },
       {
         "country": "Haiti",
-        "count": 22185
+        "count": 22175
       },
       {
         "country": "Mexico",
-        "count": 14430
+        "count": 14395
       },
       {
         "country": "Nigeria",
@@ -65,11 +65,11 @@
       },
       {
         "country": "Iran",
-        "count": 8425
+        "count": 8420
       },
       {
         "country": "Bangladesh",
-        "count": 6140
+        "count": 6135
       },
       {
         "country": "China",
@@ -77,15 +77,15 @@
       },
       {
         "country": "Congo, Democratic Republic of the",
-        "count": 5000
+        "count": 4990
       },
       {
         "country": "Ghana",
-        "count": 4855
+        "count": 4850
       },
       {
         "country": "Pakistan",
-        "count": 4850
+        "count": 4845
       }
     ]
   },
@@ -97,7 +97,7 @@
   "source": "IRCC open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-11-15T17:31:00.217243",
+    "generated_at": "2026-11-22T18:08:59.153316",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -115,7 +115,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-15 17:31:00.214000",
+        "loaded_at": "2026-11-22 18:08:59.150000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -126,7 +126,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:55.597000",
+        "loaded_at": "2026-11-22 18:08:55.119000",
         "notes": null
       },
       {
@@ -137,7 +137,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:59.486000",
+        "loaded_at": "2026-11-22 18:08:58.409000",
         "notes": null
       }
     ]

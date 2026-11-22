@@ -15,38 +15,38 @@
         },
         {
           "country": "Non-top-10 Temporary Residents",
-          "count": 1110752
+          "count": 1110671
         },
         {
           "country": "Cameroon",
-          "count": 1024429
+          "count": 1024605
         },
         {
           "country": "India",
-          "count": 1001200
+          "count": 1001278
         },
         {
           "country": "China",
-          "count": 601889
+          "count": 601933
         },
         {
           "country": "Philippines",
-          "count": 448868
+          "count": 448881
         },
         {
           "country": "Non-top-10 Permanent Residents",
-          "count": 303901
+          "count": 303524
         },
         {
           "country": "Algeria",
-          "count": 285886
+          "count": 285934
         },
         {
           "country": "United Kingdom",
           "count": 284328
         }
       ],
-      "non_top_10": 2215519,
+      "non_top_10": 2215618,
       "source_period": "Naturalized 2021, PR 2025, Temporary 2025",
       "estimation_basis": "Sum of estimated naturalized, permanent resident, and temporary resident category outputs.",
       "is_estimated": true
@@ -109,46 +109,46 @@
       "top10": [
         {
           "country": "Cameroon",
-          "count": 1024429
+          "count": 1024605
         },
         {
           "country": "Algeria",
-          "count": 231461
+          "count": 231501
         },
         {
           "country": "Morocco",
-          "count": 223317
+          "count": 223355
         },
         {
           "country": "France",
-          "count": 167166
+          "count": 167195
         },
         {
           "country": "Ivory Coast, Republic of",
-          "count": 148735
+          "count": 148761
         },
         {
           "country": "Haiti",
-          "count": 143163
+          "count": 143188
         },
         {
           "country": "Congo, Democratic Republic of the",
-          "count": 98585
+          "count": 98602
         },
         {
           "country": "Tunisia",
-          "count": 70724
+          "count": 70736
         },
         {
           "country": "Burundi",
-          "count": 45435
+          "count": 45443
         },
         {
-          "country": "Benin, Republic of",
-          "count": 34290
+          "country": "Mauritius",
+          "count": 34296
         }
       ],
-      "non_top_10": 303901,
+      "non_top_10": 303524,
       "source_period": "2025 IRCC annual distribution scaled to current estimated stock",
       "estimation_basis": "Latest complete IRCC permanent resident distribution scaled to the current estimated stock.",
       "is_estimated": true
@@ -160,46 +160,46 @@
       "top10": [
         {
           "country": "India",
-          "count": 613654
+          "count": 613732
         },
         {
           "country": "China",
-          "count": 275293
+          "count": 275337
         },
         {
           "country": "Nigeria",
-          "count": 184641
+          "count": 184703
         },
         {
           "country": "Haiti",
-          "count": 118813
+          "count": 118836
         },
         {
           "country": "Mexico",
-          "count": 109042
+          "count": 108891
         },
         {
           "country": "Philippines",
-          "count": 102896
+          "count": 102909
         },
         {
           "country": "Iran",
-          "count": 86283
+          "count": 86286
         },
         {
           "country": "France",
-          "count": 66333
+          "count": 66348
         },
         {
           "country": "Bangladesh",
-          "count": 57642
+          "count": 57628
         },
         {
           "country": "Algeria",
-          "count": 54425
+          "count": 54433
         }
       ],
-      "non_top_10": 1110752,
+      "non_top_10": 1110671,
       "source_period": "Study 2025, work 2025, asylum n/a",
       "estimation_basis": "Combined latest study, work, and asylum country distributions scaled to the current temporary resident total.",
       "is_estimated": true
@@ -210,7 +210,7 @@
     "foreign_born_definition": "Foreign-born total on this site is naturalized citizens plus permanent residents plus temporary residents."
   },
   "freshness": {
-    "generated_at": "2026-11-15T17:31:00.217243",
+    "generated_at": "2026-11-22T18:08:59.153316",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -228,7 +228,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-15 17:31:00.214000",
+        "loaded_at": "2026-11-22 18:08:59.150000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -239,7 +239,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:54.484000",
+        "loaded_at": "2026-11-22 18:08:54.072000",
         "notes": null
       },
       {
@@ -250,7 +250,7 @@
         "reference_period": "2021-07-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:29:29.921000",
+        "loaded_at": "2026-11-22 18:07:28.989000",
         "notes": null
       },
       {
@@ -261,7 +261,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:31:00.019000",
+        "loaded_at": "2026-11-22 18:08:58.939000",
         "notes": null
       },
       {
@@ -272,7 +272,7 @@
         "reference_period": "1946-01-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:29:29.412000",
+        "loaded_at": "2026-11-22 18:07:28.863000",
         "notes": null
       },
       {
@@ -283,7 +283,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:38.363000",
+        "loaded_at": "2026-11-22 18:08:37.273000",
         "notes": null
       },
       {
@@ -294,7 +294,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:55.597000",
+        "loaded_at": "2026-11-22 18:08:55.119000",
         "notes": null
       },
       {
@@ -305,7 +305,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-15 17:30:59.486000",
+        "loaded_at": "2026-11-22 18:08:58.409000",
         "notes": null
       }
     ]
