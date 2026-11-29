@@ -210,7 +210,7 @@
     "foreign_born_definition": "Foreign-born total on this site is naturalized citizens plus permanent residents plus temporary residents."
   },
   "freshness": {
-    "generated_at": "2026-11-22T18:08:59.153316",
+    "generated_at": "2026-11-29T18:57:45.977047",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -228,7 +228,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-22 18:08:59.150000",
+        "loaded_at": "2026-11-29 18:57:45.974000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -239,7 +239,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:54.072000",
+        "loaded_at": "2026-11-29 18:57:37.646000",
         "notes": null
       },
       {
@@ -250,7 +250,7 @@
         "reference_period": "2021-07-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:07:28.989000",
+        "loaded_at": "2026-11-29 18:56:15.455000",
         "notes": null
       },
       {
@@ -261,7 +261,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:58.939000",
+        "loaded_at": "2026-11-29 18:57:45.736000",
         "notes": null
       },
       {
@@ -272,7 +272,7 @@
         "reference_period": "1946-01-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:07:28.863000",
+        "loaded_at": "2026-11-29 18:56:15.251000",
         "notes": null
       },
       {
@@ -283,7 +283,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:37.273000",
+        "loaded_at": "2026-11-29 18:57:21.101000",
         "notes": null
       },
       {
@@ -294,7 +294,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:55.119000",
+        "loaded_at": "2026-11-29 18:57:40.556000",
         "notes": null
       },
       {
@@ -305,7 +305,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:58.409000",
+        "loaded_at": "2026-11-29 18:57:45.170000",
         "notes": null
       }
     ]

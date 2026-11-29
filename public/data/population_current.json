@@ -4,7 +4,7 @@
   "source": "Statistics Canada 17-10-0009-01",
   "frequency": "Quarterly",
   "freshness": {
-    "generated_at": "2026-11-22T18:08:59.153316",
+    "generated_at": "2026-11-29T18:57:45.977047",
     "latest_source_reference": "1946-01-01 to 2026-07-01",
     "stale": false,
     "failed_sources": [],
@@ -17,7 +17,7 @@
         "reference_period": "1946-01-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-22 18:07:28.863000",
+        "loaded_at": "2026-11-29 18:56:15.251000",
         "notes": null
       }
     ]

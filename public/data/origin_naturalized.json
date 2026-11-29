@@ -1142,7 +1142,7 @@
   "source": "Statistics Canada 98-10-0302-01",
   "frequency": "Census (every 5 years)",
   "freshness": {
-    "generated_at": "2026-11-22T18:08:59.153316",
+    "generated_at": "2026-11-29T18:57:45.977047",
     "latest_source_reference": "2021 to 2021",
     "stale": false,
     "failed_sources": [],
@@ -1155,7 +1155,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-11-22 18:08:54.072000",
+        "loaded_at": "2026-11-29 18:57:37.646000",
         "notes": null
       }
     ]
