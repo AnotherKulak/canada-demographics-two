@@ -1351,7 +1351,7 @@
   },
   "note": "Quarterly StatsCan data is used where available. Earlier years fall back to annual IRCC series and are labeled as blended history.",
   "freshness": {
-    "generated_at": "2026-11-29T18:57:45.977047",
+    "generated_at": "2026-12-06T18:59:48.754331",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -1369,7 +1369,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-11-29 18:57:45.974000",
+        "loaded_at": "2026-12-06 18:59:48.751000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -1380,7 +1380,7 @@
         "reference_period": "2021-07-01 to 2026-07-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-11-29 18:56:15.455000",
+        "loaded_at": "2026-12-06 18:57:32.055000",
         "notes": null
       },
       {
@@ -1391,7 +1391,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-29 18:57:40.556000",
+        "loaded_at": "2026-12-06 18:59:34.882000",
         "notes": null
       },
       {
@@ -1402,7 +1402,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-11-29 18:57:45.170000",
+        "loaded_at": "2026-12-06 18:59:46.493000",
         "notes": null
       }
     ]
