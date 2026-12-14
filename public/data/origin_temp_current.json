@@ -97,7 +97,7 @@
   "source": "IRCC open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-12-06T18:59:48.754331",
+    "generated_at": "2026-12-14T02:15:30.355324",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -115,7 +115,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-12-06 18:59:48.751000",
+        "loaded_at": "2026-12-14 02:15:30.352000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -126,7 +126,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-06 18:59:34.882000",
+        "loaded_at": "2026-12-14 02:15:24.996000",
         "notes": null
       },
       {
@@ -137,7 +137,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-06 18:59:46.493000",
+        "loaded_at": "2026-12-14 02:15:29.216000",
         "notes": null
       }
     ]
