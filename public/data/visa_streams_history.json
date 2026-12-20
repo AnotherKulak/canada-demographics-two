@@ -101,7 +101,7 @@
     {
       "date": "2019-01-01",
       "stream": "annual_work_permit_holders",
-      "count": 62875,
+      "count": 62870,
       "cadence": "annual",
       "source_origin": "ircc"
     },
@@ -1301,6 +1301,62 @@
       "count": 1496248,
       "cadence": "quarterly",
       "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "asylum_no_permit",
+      "count": 141713,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "asylum_study_permit_only",
+      "count": 2378,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "asylum_work_and_study",
+      "count": 17847,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "asylum_work_permit_only",
+      "count": 349809,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "permit_other",
+      "count": 136583,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "permit_study_only",
+      "count": 410132,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "permit_work_and_study",
+      "count": 147300,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
+    },
+    {
+      "date": "2026-10-01",
+      "stream": "permit_work_only",
+      "count": 1506829,
+      "cadence": "quarterly",
+      "source_origin": "statcan"
     }
   ],
   "series_meta": {
@@ -1351,7 +1407,7 @@
   },
   "note": "Quarterly StatsCan data is used where available. Earlier years fall back to annual IRCC series and are labeled as blended history.",
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
+    "generated_at": "2026-12-20T15:55:33.052583",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -1369,7 +1425,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-12-14 02:15:30.352000",
+        "loaded_at": "2026-12-20 15:55:33.050000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -1377,10 +1433,10 @@
         "source_family": "statcan",
         "source_id": "17-10-0121-01",
         "resource_id": null,
-        "reference_period": "2021-07-01 to 2026-07-01",
+        "reference_period": "2021-07-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:14:14.452000",
+        "loaded_at": "2026-12-20 15:54:03.681000",
         "notes": null
       },
       {
@@ -1391,7 +1447,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:24.996000",
+        "loaded_at": "2026-12-20 15:55:27.900000",
         "notes": null
       },
       {
@@ -1402,7 +1458,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:29.216000",
+        "loaded_at": "2026-12-20 15:55:32.247000",
         "notes": null
       }
     ]

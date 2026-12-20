@@ -162,12 +162,12 @@
     },
     {
       "year": 2018,
-      "country": "Burundi",
+      "country": "Cameroon",
       "count": 295
     },
     {
       "year": 2018,
-      "country": "Cameroon",
+      "country": "Burundi",
       "count": 295
     },
     {
@@ -553,59 +553,59 @@
     {
       "year": 2026,
       "country": "Cameroon",
-      "count": 7380
+      "count": 8330
     },
     {
       "year": 2026,
       "country": "Algeria",
-      "count": 2590
+      "count": 3035
     },
     {
       "year": 2026,
       "country": "France",
-      "count": 1725
+      "count": 1980
     },
     {
       "year": 2026,
       "country": "Morocco",
-      "count": 1680
+      "count": 1940
     },
     {
       "year": 2026,
       "country": "Ivory Coast, Republic of",
-      "count": 1105
+      "count": 1325
     },
     {
       "year": 2026,
       "country": "Haiti",
-      "count": 760
+      "count": 865
     },
     {
       "year": 2026,
       "country": "Congo, Democratic Republic of the",
-      "count": 625
+      "count": 700
     },
     {
       "year": 2026,
       "country": "Tunisia",
-      "count": 585
+      "count": 700
     },
     {
       "year": 2026,
       "country": "Burundi",
-      "count": 550
+      "count": 675
     },
     {
       "year": 2026,
       "country": "Lebanon",
-      "count": 140
+      "count": 155
     }
   ],
   "note": "Top 10 countries by all-time cumulative admissions",
   "source": "IRCC Permanent Residents \u2014 open.canada.ca",
   "frequency": "Annual aggregation of monthly data",
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
+    "generated_at": "2026-12-20T15:55:33.052583",
     "latest_source_reference": "2015 to 2026",
     "stale": false,
     "failed_sources": [],
@@ -618,7 +618,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:30.094000",
+        "loaded_at": "2026-12-20 15:55:32.814000",
         "notes": null
       }
     ]

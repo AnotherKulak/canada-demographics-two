@@ -38,14 +38,14 @@
       "count": 530
     },
     {
-      "country": "Benin, Republic of",
+      "country": "Mauritius",
       "count": 400
     }
   ],
   "source": "IRCC Permanent Residents \u2014 open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
+    "generated_at": "2026-12-20T15:55:33.052583",
     "latest_source_reference": "2015 to 2026",
     "stale": false,
     "failed_sources": [],
@@ -58,7 +58,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:30.094000",
+        "loaded_at": "2026-12-20 15:55:32.814000",
         "notes": null
       }
     ]

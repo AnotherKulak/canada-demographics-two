@@ -1,53 +1,53 @@
 {
-  "ref_date": "2026-07-01",
-  "total_npr": 2779774,
+  "ref_date": "2026-10-01",
+  "total_npr": 2712591,
   "streams": [
     {
       "stream": "permit_work_only",
-      "count": 1496248,
-      "pct": 53.8
+      "count": 1506829,
+      "pct": 55.5
     },
     {
       "stream": "permit_study_only",
-      "count": 399133,
-      "pct": 14.4
+      "count": 410132,
+      "pct": 15.1
     },
     {
       "stream": "asylum_work_permit_only",
-      "count": 357680,
+      "count": 349809,
       "pct": 12.9
     },
     {
       "stream": "permit_work_and_study",
-      "count": 220770,
-      "pct": 7.9
+      "count": 147300,
+      "pct": 5.4
     },
     {
       "stream": "asylum_no_permit",
-      "count": 147070,
-      "pct": 5.3
+      "count": 141713,
+      "pct": 5.2
     },
     {
       "stream": "permit_other",
-      "count": 133533,
-      "pct": 4.8
+      "count": 136583,
+      "pct": 5.0
     },
     {
       "stream": "asylum_work_and_study",
-      "count": 22650,
-      "pct": 0.8
+      "count": 17847,
+      "pct": 0.7
     },
     {
       "stream": "asylum_study_permit_only",
-      "count": 2690,
+      "count": 2378,
       "pct": 0.1
     }
   ],
   "source": "Statistics Canada 17-10-0121-01",
   "frequency": "Quarterly",
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
-    "latest_source_reference": "2021-07-01 to 2026-07-01",
+    "generated_at": "2026-12-20T15:55:33.052583",
+    "latest_source_reference": "2021-07-01 to 2026-10-01",
     "stale": false,
     "failed_sources": [],
     "sources": [
@@ -56,10 +56,10 @@
         "source_family": "statcan",
         "source_id": "17-10-0121-01",
         "resource_id": null,
-        "reference_period": "2021-07-01 to 2026-07-01",
+        "reference_period": "2021-07-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:14:14.452000",
+        "loaded_at": "2026-12-20 15:54:03.681000",
         "notes": null
       }
     ]

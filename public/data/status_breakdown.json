@@ -25,47 +25,47 @@
       {
         "status": "non_permanent_resident",
         "label": "Temporary Residents",
-        "count": 2779774,
-        "ref_date": "2026-07-01",
+        "count": 2712591,
+        "ref_date": "2026-10-01",
         "source": "Statistics Canada 17-10-0121-01"
       }
     ],
-    "total": 38183404
+    "total": 38116221
   },
   "estimated_latest": {
     "rows": [
       {
         "status": "canadian_born",
         "label": "Canadian-born Citizens",
-        "count": 29803349,
-        "ref_date": "2026-07-01",
+        "count": 29901663,
+        "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
       {
         "status": "naturalized",
         "label": "Naturalized Citizens",
-        "count": 6724078,
-        "ref_date": "2026-07-01",
+        "count": 6746259,
+        "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
       {
         "status": "permanent_resident",
         "label": "Permanent Residents",
-        "count": 2491206,
-        "ref_date": "2026-07-01",
+        "count": 2499423,
+        "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
       {
         "status": "non_permanent_resident",
         "label": "Temporary Residents",
-        "count": 2779774,
-        "ref_date": "2026-07-01",
+        "count": 2712591,
+        "ref_date": "2026-10-01",
         "source": "Statistics Canada 17-10-0121-01"
       }
     ],
-    "total": 41798407,
-    "reconciles_to_population_total": 41798407,
-    "ref_date": "2026-07-01"
+    "total": 41859936,
+    "reconciles_to_population_total": 41859936,
+    "ref_date": "2026-10-01"
   },
   "census_snapshots": [
     {
@@ -91,8 +91,8 @@
   ],
   "latest_census_year": 2021,
   "source_dates": {
-    "population_current": "2026-07-01",
-    "npr_current": "2026-07-01",
+    "population_current": "2026-10-01",
+    "npr_current": "2026-10-01",
     "census_status": "2021"
   },
   "methodology": {
@@ -101,7 +101,7 @@
     "estimated_definition": "Estimated uses a common-date snapshot anchored to the latest total population and temporary resident total."
   },
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
+    "generated_at": "2026-12-20T15:55:33.052583",
     "latest_source_reference": "2021 to 2021",
     "stale": false,
     "failed_sources": [],
@@ -111,10 +111,10 @@
         "source_family": "statcan",
         "source_id": "17-10-0121-01",
         "resource_id": null,
-        "reference_period": "2021-07-01 to 2026-07-01",
+        "reference_period": "2021-07-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:14:14.452000",
+        "loaded_at": "2026-12-20 15:54:03.681000",
         "notes": null
       },
       {
@@ -122,10 +122,10 @@
         "source_family": "statcan",
         "source_id": "17-10-0009-01",
         "resource_id": null,
-        "reference_period": "1946-01-01 to 2026-07-01",
+        "reference_period": "1946-01-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:14:14.284000",
+        "loaded_at": "2026-12-20 15:54:03.508000",
         "notes": null
       },
       {
@@ -136,7 +136,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:11.467000",
+        "loaded_at": "2026-12-20 15:55:10.745000",
         "notes": null
       }
     ]

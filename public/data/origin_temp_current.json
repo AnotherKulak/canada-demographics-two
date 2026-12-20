@@ -4,7 +4,7 @@
     "top10": [
       {
         "country": "India",
-        "count": 98910
+        "count": 98885
       },
       {
         "country": "China",
@@ -12,15 +12,15 @@
       },
       {
         "country": "Nigeria",
-        "count": 27610
+        "count": 27590
       },
       {
         "country": "Philippines",
-        "count": 21030
+        "count": 21020
       },
       {
         "country": "France",
-        "count": 13760
+        "count": 13755
       },
       {
         "country": "Vietnam",
@@ -36,7 +36,7 @@
       },
       {
         "country": "United States",
-        "count": 8750
+        "count": 8745
       },
       {
         "country": "Mexico",
@@ -49,7 +49,7 @@
     "top10": [
       {
         "country": "India",
-        "count": 28835
+        "count": 28805
       },
       {
         "country": "Haiti",
@@ -57,27 +57,27 @@
       },
       {
         "country": "Mexico",
-        "count": 14395
+        "count": 14340
       },
       {
         "country": "Nigeria",
-        "count": 10835
+        "count": 10820
       },
       {
         "country": "Iran",
-        "count": 8420
+        "count": 8410
       },
       {
         "country": "Bangladesh",
-        "count": 6135
+        "count": 6130
       },
       {
         "country": "China",
-        "count": 5790
+        "count": 5785
       },
       {
         "country": "Congo, Democratic Republic of the",
-        "count": 4990
+        "count": 4980
       },
       {
         "country": "Ghana",
@@ -97,7 +97,7 @@
   "source": "IRCC open.canada.ca",
   "frequency": "Monthly",
   "freshness": {
-    "generated_at": "2026-12-14T02:15:30.355324",
+    "generated_at": "2026-12-20T15:55:33.052583",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
@@ -115,7 +115,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-12-14 02:15:30.352000",
+        "loaded_at": "2026-12-20 15:55:33.050000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -126,7 +126,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:24.996000",
+        "loaded_at": "2026-12-20 15:55:27.900000",
         "notes": null
       },
       {
@@ -137,7 +137,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-14 02:15:29.216000",
+        "loaded_at": "2026-12-20 15:55:32.247000",
         "notes": null
       }
     ]
