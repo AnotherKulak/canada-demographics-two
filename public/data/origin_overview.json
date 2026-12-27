@@ -3,50 +3,50 @@
     {
       "category": "foreign_born_total",
       "label": "Foreign-born Total",
-      "total": 11958273,
+      "total": 28810821,
       "top10": [
         {
+          "country": "Cameroon",
+          "count": 5366957
+        },
+        {
           "country": "Non-top-10 Naturalized",
-          "count": 2523961
+          "count": 4882032
         },
         {
           "country": "Asia",
-          "count": 2209889
+          "count": 4274532
+        },
+        {
+          "country": "Non-top-10 Permanent Residents",
+          "count": 1589876
+        },
+        {
+          "country": "India",
+          "count": 1351080
+        },
+        {
+          "country": "Algeria",
+          "count": 1265720
+        },
+        {
+          "country": "Morocco",
+          "count": 1169952
         },
         {
           "country": "Non-top-10 Temporary Residents",
           "count": 1083797
         },
         {
-          "country": "Cameroon",
-          "count": 1027985
-        },
-        {
-          "country": "India",
-          "count": 987812
+          "country": "France",
+          "count": 940539
         },
         {
           "country": "China",
-          "count": 596488
-        },
-        {
-          "country": "Philippines",
-          "count": 447546
-        },
-        {
-          "country": "Non-top-10 Permanent Residents",
-          "count": 304524
-        },
-        {
-          "country": "Algeria",
-          "count": 285366
-        },
-        {
-          "country": "United Kingdom",
-          "count": 285266
+          "count": 902625
         }
       ],
-      "non_top_10": 2205639,
+      "non_top_10": 5983711,
       "source_period": "Naturalized 2021, PR 2025, Temporary 2025",
       "estimation_basis": "Sum of estimated naturalized, permanent resident, and temporary resident category outputs.",
       "is_estimated": true
@@ -54,50 +54,50 @@
     {
       "category": "naturalized",
       "label": "Naturalized Citizens",
-      "total": 6746259,
+      "total": 13049115,
       "top10": [
         {
           "country": "Asia",
-          "count": 2209889
+          "count": 4274532
         },
         {
           "country": "India",
-          "count": 388824
+          "count": 752092
         },
         {
           "country": "Philippines",
-          "count": 347113
+          "count": 671412
         },
         {
           "country": "China",
-          "count": 327673
+          "count": 633810
         },
         {
           "country": "United Kingdom",
-          "count": 285266
+          "count": 551782
         },
         {
           "country": "Hong Kong",
-          "count": 153003
+          "count": 295949
         },
         {
           "country": "Italy",
-          "count": 139101
+          "count": 269060
         },
         {
           "country": "Pakistan",
-          "count": 138678
+          "count": 268242
         },
         {
           "country": "Vietnam",
-          "count": 119321
+          "count": 230799
         },
         {
           "country": "United States",
-          "count": 113430
+          "count": 219405
         }
       ],
-      "non_top_10": 2523961,
+      "non_top_10": 4882032,
       "source_period": "2021 census distribution scaled to current estimated stock",
       "estimation_basis": "Latest naturalized census distribution scaled to the current estimated naturalized stock.",
       "is_estimated": true
@@ -105,50 +105,50 @@
     {
       "category": "permanent_resident",
       "label": "Permanent Residents",
-      "total": 2499423,
+      "total": 13049115,
       "top10": [
         {
           "country": "Cameroon",
-          "count": 1027985
+          "count": 5366957
         },
         {
           "country": "Algeria",
-          "count": 232264
+          "count": 1212618
         },
         {
           "country": "Morocco",
-          "count": 224092
+          "count": 1169952
         },
         {
           "country": "France",
-          "count": 167747
+          "count": 875780
         },
         {
           "country": "Ivory Coast, Republic of",
-          "count": 149251
+          "count": 779219
         },
         {
           "country": "Haiti",
-          "count": 143660
+          "count": 750027
         },
         {
           "country": "Congo, Democratic Republic of the",
-          "count": 98927
+          "count": 516485
         },
         {
           "country": "Tunisia",
-          "count": 70970
+          "count": 370522
         },
         {
           "country": "Burundi",
-          "count": 45593
+          "count": 238032
         },
         {
-          "country": "Benin, Republic of",
-          "count": 34410
+          "country": "Mauritius",
+          "count": 179647
         }
       ],
-      "non_top_10": 304524,
+      "non_top_10": 1589876,
       "source_period": "2025 IRCC annual distribution scaled to current estimated stock",
       "estimation_basis": "Latest complete IRCC permanent resident distribution scaled to the current estimated stock.",
       "is_estimated": true
@@ -210,13 +210,17 @@
     "foreign_born_definition": "Foreign-born total on this site is naturalized citizens plus permanent residents plus temporary residents."
   },
   "freshness": {
-    "generated_at": "2026-12-20T15:55:33.052583",
+    "generated_at": "2026-12-27T17:11:52.670206",
     "latest_source_reference": "2015 to 2026",
     "stale": true,
     "failed_sources": [
       {
         "dataset_key": "asylum_claimants_monthly",
         "error": "Missing asylum claimant XLSX resources"
+      },
+      {
+        "dataset_key": "status_breakdown_census",
+        "error": "522 Server Error: <none> for url: https://www150.statcan.gc.ca/n1/tbl/csv/98100302-eng.zip"
       }
     ],
     "sources": [
@@ -228,7 +232,7 @@
         "reference_period": null,
         "cadence": null,
         "status": "failed",
-        "loaded_at": "2026-12-20 15:55:33.050000",
+        "loaded_at": "2026-12-27 17:11:52.667000",
         "notes": "Missing asylum claimant XLSX resources"
       },
       {
@@ -239,7 +243,7 @@
         "reference_period": "2021 to 2021",
         "cadence": "Census (every 5 years)",
         "status": "success",
-        "loaded_at": "2026-12-20 15:55:26.830000",
+        "loaded_at": "2026-12-27 17:11:46.242000",
         "notes": null
       },
       {
@@ -250,7 +254,7 @@
         "reference_period": "2021-07-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:54:03.681000",
+        "loaded_at": "2026-12-27 17:10:19.933000",
         "notes": null
       },
       {
@@ -261,7 +265,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:55:32.814000",
+        "loaded_at": "2026-12-27 17:11:52.417000",
         "notes": null
       },
       {
@@ -272,7 +276,7 @@
         "reference_period": "1946-01-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:54:03.508000",
+        "loaded_at": "2026-12-27 17:10:19.739000",
         "notes": null
       },
       {
@@ -280,11 +284,11 @@
         "source_family": "statcan",
         "source_id": "98-10-0302-01",
         "resource_id": null,
-        "reference_period": "2021 to 2021",
-        "cadence": "Census (every 5 years)",
-        "status": "success",
-        "loaded_at": "2026-12-20 15:55:10.745000",
-        "notes": null
+        "reference_period": null,
+        "cadence": null,
+        "status": "failed",
+        "loaded_at": "2026-12-27 17:10:39.414000",
+        "notes": "522 Server Error: <none> for url: https://www150.statcan.gc.ca/n1/tbl/csv/98100302-eng.zip"
       },
       {
         "dataset_key": "study_permits_monthly",
@@ -294,7 +298,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:55:27.900000",
+        "loaded_at": "2026-12-27 17:11:47.397000",
         "notes": null
       },
       {
@@ -305,7 +309,7 @@
         "reference_period": "2015 to 2026",
         "cadence": "Monthly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:55:32.247000",
+        "loaded_at": "2026-12-27 17:11:51.825000",
         "notes": null
       }
     ]

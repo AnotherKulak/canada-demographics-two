@@ -4,21 +4,21 @@
       {
         "status": "canadian_born",
         "label": "Canadian-born Citizens",
-        "count": 27042125,
+        "count": 0,
         "ref_date": "2021-01-01",
         "source": "Statistics Canada 98-10-0302-01"
       },
       {
         "status": "naturalized",
         "label": "Naturalized Citizens",
-        "count": 6101105,
+        "count": 0,
         "ref_date": "2021-01-01",
         "source": "Statistics Canada 98-10-0302-01"
       },
       {
         "status": "permanent_resident",
         "label": "Permanent Residents",
-        "count": 2260400,
+        "count": 0,
         "ref_date": "2021-01-01",
         "source": "Statistics Canada 98-10-0302-01"
       },
@@ -30,28 +30,28 @@
         "source": "Statistics Canada 17-10-0121-01"
       }
     ],
-    "total": 38116221
+    "total": 2712591
   },
   "estimated_latest": {
     "rows": [
       {
         "status": "canadian_born",
         "label": "Canadian-born Citizens",
-        "count": 29901663,
+        "count": 13049115,
         "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
       {
         "status": "naturalized",
         "label": "Naturalized Citizens",
-        "count": 6746259,
+        "count": 13049115,
         "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
       {
         "status": "permanent_resident",
         "label": "Permanent Residents",
-        "count": 2499423,
+        "count": 13049115,
         "ref_date": "2026-10-01",
         "source": "Estimated from latest population + census resident shares"
       },
@@ -67,28 +67,7 @@
     "reconciles_to_population_total": 41859936,
     "ref_date": "2026-10-01"
   },
-  "census_snapshots": [
-    {
-      "year": 2021,
-      "status": "canadian_born",
-      "count": 27042125
-    },
-    {
-      "year": 2021,
-      "status": "naturalized",
-      "count": 6101105
-    },
-    {
-      "year": 2021,
-      "status": "non_permanent_resident",
-      "count": 924850
-    },
-    {
-      "year": 2021,
-      "status": "permanent_resident",
-      "count": 2260400
-    }
-  ],
+  "census_snapshots": [],
   "latest_census_year": 2021,
   "source_dates": {
     "population_current": "2026-10-01",
@@ -101,10 +80,15 @@
     "estimated_definition": "Estimated uses a common-date snapshot anchored to the latest total population and temporary resident total."
   },
   "freshness": {
-    "generated_at": "2026-12-20T15:55:33.052583",
-    "latest_source_reference": "2021 to 2021",
-    "stale": false,
-    "failed_sources": [],
+    "generated_at": "2026-12-27T17:11:52.670206",
+    "latest_source_reference": "1946-01-01 to 2026-10-01",
+    "stale": true,
+    "failed_sources": [
+      {
+        "dataset_key": "status_breakdown_census",
+        "error": "522 Server Error: <none> for url: https://www150.statcan.gc.ca/n1/tbl/csv/98100302-eng.zip"
+      }
+    ],
     "sources": [
       {
         "dataset_key": "npr_by_type_quarterly",
@@ -114,7 +98,7 @@
         "reference_period": "2021-07-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:54:03.681000",
+        "loaded_at": "2026-12-27 17:10:19.933000",
         "notes": null
       },
       {
@@ -125,7 +109,7 @@
         "reference_period": "1946-01-01 to 2026-10-01",
         "cadence": "Quarterly",
         "status": "success",
-        "loaded_at": "2026-12-20 15:54:03.508000",
+        "loaded_at": "2026-12-27 17:10:19.739000",
         "notes": null
       },
       {
@@ -133,11 +117,11 @@
         "source_family": "statcan",
         "source_id": "98-10-0302-01",
         "resource_id": null,
-        "reference_period": "2021 to 2021",
-        "cadence": "Census (every 5 years)",
-        "status": "success",
-        "loaded_at": "2026-12-20 15:55:10.745000",
-        "notes": null
+        "reference_period": null,
+        "cadence": null,
+        "status": "failed",
+        "loaded_at": "2026-12-27 17:10:39.414000",
+        "notes": "522 Server Error: <none> for url: https://www150.statcan.gc.ca/n1/tbl/csv/98100302-eng.zip"
       }
     ]
   }
